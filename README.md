@@ -114,3 +114,8 @@ Opus supports these frame sizes (in samples at your sample rate):
 ## License
 
 MIT - Based on libopus (BSD-3-Clause)
+
+## Author
+
+Brad Mills ([@MillsAirCode](https://github.com/MillsAirCode))
+
